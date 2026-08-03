@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@fancyapps/ui": "^6.1.14",
+    "@fancyapps/ui": "^5.0.36",
     "@hookform/resolvers": "^5.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^12.43.0",

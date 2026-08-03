@@ -12,9 +12,7 @@ export default function Fancybox({
     children: React.ReactNode;
 }) {
 
-
     useEffect(() => {
-
 
         NativeFancybox.bind(
             "[data-fancybox='gallery']",
@@ -22,9 +20,7 @@ export default function Fancybox({
 
                 dragToClose: true,
 
-                Thumbs: {
-                    autoStart: false,
-                },
+                Thumbs: false,
 
                 Toolbar: {
                     display: {
@@ -46,14 +42,15 @@ export default function Fancybox({
 
 
         return () => {
+            NativeFancybox.unbind(
+                "[data-fancybox='gallery']"
+            );
 
-            NativeFancybox.destroy();
-
+            NativeFancybox.close();
         };
 
 
     }, []);
-
 
 
     return <>{children}</>;
