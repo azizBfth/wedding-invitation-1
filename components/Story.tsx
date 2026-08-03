@@ -7,7 +7,7 @@ const stories = [
   {
     title: "First Meeting",
     date: "Dec 2025",
-    image: "/images/story/meeting.jpg",
+    image: "/images/story/1.jpg",
     description:
       "Our paths crossed for the first time, and what started as a simple conversation soon became something truly special.",
   },
@@ -15,14 +15,14 @@ const stories = [
   {
     title: "The Proposal",
     date: "Fev 2026",
-    image: "/images/story/engagement.jpg",
+    image: "/images/story/2.jpg",
     description:
       "A magical moment filled with joy, love, and a heartfelt 'Yes' that marked the beginning of our forever.",
   },
   {
     title: "Wedding Day",
     date: "Oct 2028",
-    image: "/images/story/wedding.jpg",
+    image: "/images/story/3.jpg",
     description:
       "Now we are ready to begin our greatest adventure together, surrounded by our family and closest friends.",
   },
