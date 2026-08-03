@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root{
+    --background:#0b0b0b;
+    --foreground:#ffffff;
+
+    --gold:#D4AF37;
+    --gold-light:#F5D67B;
+
+    --card:rgba(255,255,255,.08);
+
+    --border:rgba(255,255,255,.12);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--background);
+    color:var(--foreground);
+    font-family:var(--font-body);
+}
+
+h1,h2,h3,h4{
+    font-family:var(--font-title);
+}
+
+.glass{
+    background:var(--card);
+    backdrop-filter:blur(16px);
+    border:1px solid var(--border);
+}
+
+.gold{
+    color:var(--gold);
+}
